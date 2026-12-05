@@ -1,0 +1,132 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>順天時報 Crypto版 2026年12月06日</title><style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfbf9; --paper:#fff; --ink:#1a1a1a; --ink-2:#4a4a4a; --dim:#767676;
+  --rule:#e0ddd6; --rule-strong:#1a1a1a;
+  --accent:#b3261e; --accent-soft:#fdf3f2;
+  --lv1:#1f7a3d; --lv2:#b8860b; --lv3:#d2691e; --lv4:#b3261e;
+  --up:#b3261e; --down:#1f7a3d;
+  --serif:"Noto Serif TC","Songti TC","PingFang TC",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC",
+         "Microsoft JhengHei",Roboto,Helvetica,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#12120f; --paper:#1a1a17; --ink:#eceae4; --ink-2:#c4c1b8; --dim:#8f8c85;
+  --rule:#32312c; --rule-strong:#eceae4;
+  --accent:#e8564c; --accent-soft:#2a1815;
+  --lv1:#4ea96b; --lv2:#d4a72c; --lv3:#e8863f; --lv4:#e8564c;
+  --up:#e8564c; --down:#4ea96b;
+}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.7;
+  padding:0 20px 60px;max-width:1080px;margin-inline:auto}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+p{margin:0 0 .85em}
+
+/* ── 報頭 ───────────────────────────────────────── */
+.masthead{border-bottom:3px double var(--rule-strong);padding:28px 0 14px;margin-bottom:6px}
+.masthead h1{font-family:var(--serif);font-size:clamp(2rem,6vw,3.2rem);
+  font-weight:800;letter-spacing:.06em;margin:0;line-height:1.05}
+.masthead .kicker{font-family:var(--sans);font-size:.7rem;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:8px}
+.dateline{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;
+  border-bottom:1px solid var(--rule);padding:8px 0 10px;margin-bottom:26px;
+  font-size:.76rem;letter-spacing:.06em;color:var(--dim);text-transform:uppercase}
+.dateline b{color:var(--ink);font-weight:700}
+
+/* ── 通欄標題 ───────────────────────────────────── */
+.section-head{font-family:var(--sans);font-size:.72rem;font-weight:800;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--accent);
+  border-top:2px solid var(--rule-strong);padding-top:8px;margin:42px 0 18px;
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.section-head .sub{font-weight:400;letter-spacing:.04em;color:var(--dim);
+  text-transform:none;font-size:.74rem}
+
+/* ── 頭條 ───────────────────────────────────────── */
+.lead{border-bottom:1px solid var(--rule);padding-bottom:26px;margin-bottom:26px}
+.lead h2{font-family:var(--serif);font-size:clamp(1.5rem,4.2vw,2.3rem);
+  line-height:1.22;font-weight:800;margin:.1em 0 .35em;letter-spacing:-.01em}
+.lead .standfirst{font-size:1.04rem;color:var(--ink-2);line-height:1.72;
+  max-width:62ch}
+.byline{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--dim);margin-bottom:6px;display:flex;gap:10px;align-items:center;
+  flex-wrap:wrap}
+
+/* ── 報導欄位 ───────────────────────────────────── */
+.grid{display:grid;gap:28px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}}
+
+article.story{border-top:1px solid var(--rule);padding-top:14px}
+article.story h3{font-family:var(--serif);font-size:1.18rem;line-height:1.32;
+  font-weight:700;margin:.2em 0 .4em}
+article.story.big h3{font-size:1.5rem}
+article.story p{font-size:.94rem;color:var(--ink-2)}
+article.story .meta{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--dim);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+/* 等級標記 —— 取代原本的 emoji,用報紙的旗標做法 */
+.flag{display:inline-block;font-size:.64rem;font-weight:800;letter-spacing:.12em;
+  text-transform:uppercase;padding:2px 7px;border:1px solid currentColor;
+  border-radius:2px;white-space:nowrap}
+.flag.l1,.flag.calm{color:var(--lv1)}
+.flag.l2,.flag.watch{color:var(--lv2)}
+.flag.l3,.flag.spike{color:var(--lv3)}
+.flag.l4,.flag.call{color:var(--lv4);background:var(--accent-soft)}
+
+/* ── 數據區塊 ───────────────────────────────────── */
+.figure{background:var(--paper);border:1px solid var(--rule);padding:14px 16px;
+  margin:16px 0}
+.figure .cap{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--dim);margin-bottom:8px;font-weight:700}
+.stat-row{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:flex-end}
+.stat{display:flex;flex-direction:column;gap:1px}
+.stat .k{font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.stat .v{font-family:var(--mono);font-size:1.5rem;font-weight:700;line-height:1.1}
+.stat .v.sm{font-size:1.05rem}
+.delta{font-family:var(--mono);font-size:.78rem;font-weight:700}
+.delta.up{color:var(--up)} .delta.down{color:var(--down)} .delta.flat{color:var(--dim)}
+
+/* ── 表格 ───────────────────────────────────────── */
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:.86rem;min-width:460px}
+thead th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--dim);font-weight:800;text-align:left;
+  border-bottom:2px solid var(--rule-strong);padding:6px 10px}
+td{padding:7px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+tr.group td{background:var(--paper);font-weight:700;border-bottom:1px solid var(--rule-strong)}
+tr.hl td{background:var(--accent-soft)}
+
+/* ── 引文 / 觀點 ────────────────────────────────── */
+.pullquote{font-family:var(--serif);font-size:1.16rem;line-height:1.5;
+  border-left:3px solid var(--accent);padding:2px 0 2px 18px;margin:18px 0;
+  color:var(--ink)}
+.pullquote .attr{display:block;font-family:var(--sans);font-size:.74rem;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:8px}
+
+/* ── 邊欄清單 ───────────────────────────────────── */
+.briefs{list-style:none;padding:0;margin:0}
+.briefs li{border-bottom:1px solid var(--rule);padding:9px 0;font-size:.9rem}
+.briefs li:last-child{border-bottom:0}
+.briefs .when{font-family:var(--mono);font-size:.72rem;color:var(--dim);margin-right:6px}
+.briefs .why{display:block;color:var(--dim);font-size:.82rem;margin-top:2px}
+
+.note{font-size:.76rem;color:var(--dim);line-height:1.6;margin-top:8px;
+  padding-left:10px;border-left:2px solid var(--rule)}
+.dim{color:var(--dim)}
+.nowrap{white-space:nowrap}
+
+footer{border-top:3px double var(--rule-strong);margin-top:52px;padding-top:16px;
+  font-size:.74rem;color:var(--dim);line-height:1.7}
+
+@media (max-width:560px){
+  body{padding:0 14px 40px;font-size:15px}
+  .masthead{padding-top:20px}
+  .stat .v{font-size:1.25rem}
+}
+</style></head><body><header class="masthead"><div class="kicker">DeFi · 套利 · 安全事件</div><h1>順天時報 Crypto版</h1></header><div class="dateline"><span>發布 <b>2026年12月06日 07:03(台北)</b></span><span>套利 <b>0 個</b></span><span>高獎勵池 <b>4</b></span><span>安全事件 <b>15 起</b></span><span>本輪成本 <b>$0.1941</b></span></div><div class="section-head"><span>今日頭條</span><span class="sub">過去 24 小時的全局大事</span></div><ul class="briefs"></ul><div class="note">過去24小時內未查證到新重大事件，搜尋結果僅為2026年累計駭客損失摘要。</div><div class="lead"><div class="byline"><span class="flag spike">0 個機會</span><span>社群動態</span></div><h2>今日 crypto 社群動態</h2><p class="standfirst">未找到過去24-48小時內相關的DeFi套利或策略討論。</p></div><div class="section-head"><span>主題</span></div><div class="grid two"><article class="story"><div class="meta"><span class="flag spike">值得注意</span><span>ve(3,3) / DEX</span></div><h3>Pharaoh V3 Avalanche池獎勵大幅上升</h3><p>Pharaoh V3多個池獎勵APY出現顯著變化，SAVAX-WAVAX從70.7%跳升至439.7%。其他Solidly系DEX TVL多數下滑，無新協議重大排放或bribe調整公告。DefiLlama數據顯示高獎勵池集中於Avalanche與Hyperliquid。</p><ul class="briefs"><li>Pharaoh V3 SAVAX-WAVAX獎勵APY從70.7%升至439.7%（增6.22倍），TVL $1,110,159 <a href="https://defillama.com" target="_blank" rel="noopener">▸</a><span class="why">新排放或bribe流入可能開始，適合檢查是否值得新增LP部位；高APY多來自排放，易隨TVL稀釋</span></li><li>Pharaoh V3 WAVAX-USDC總APY 662.4%，7d +494.2pp，TVL $1,880,318 <a href="https://defillama.com" target="_blank" rel="noopener">▸</a><span class="why">獎勵大幅上升，關注gauge權重或bribe變化對實際收益的影響</span></li><li>Stake DAO PYUSD-CRVUSD TVL從$23M降至$14M，APY從90.7%降至18.3% <a href="https://defillama.com" target="_blank" rel="noopener">▸</a><span class="why">TVL流出伴隨獎勵腰斬，排放結束或資金撤出風險，需評估是否繼續持有</span></li></ul><div class="pullquote">檢查Pharaoh V3高獎勵池排放來源與持續性<span class="attr">✅ 該做的事</span></div></article></div><div class="section-head"><span>無重大變化</span></div><ul class="briefs"><li><span class="flag calm">無變化</span> <b>法規與政策</b><span class="why">本日無重大變化</span></li><li><span class="flag calm">無變化</span> <b>DeFi 動態</b><span class="why">本日無重大變化</span></li><li><span class="flag calm">無變化</span> <b>安全事件</b><span class="why">本日無重大變化</span></li><li><span class="flag calm">無變化</span> <b>CEX 動態</b><span class="why">本日無重大變化</span></li></ul><div class="section-head"><span>收益池的變化</span><span class="sub">比快照有用</span></div><div class="tablewrap"><table style="min-width:620px"><thead><tr><th>變化</th><th>池</th><th>鏈</th><th>獎勵 APY</th><th>TVL</th></tr></thead><tbody><tr><td class="nowrap"><span class="flag l1">新進</span></td><td><b>convex-finance</b><span class="why">MSETH-WETH</span></td><td class="dim nowrap">Ethereum</td><td class="num">獎勵 18%</td><td class="num dim">$1,394,737</td></tr><tr><td class="nowrap"><span class="flag l1">新進</span></td><td><b>mento-v3</b><span class="why">AUSD-USDM</span></td><td class="dim nowrap">Monad</td><td class="num">獎勵 17%</td><td class="num dim">$1,764,230</td></tr><tr><td class="nowrap"><span class="flag l4">6.22x</span></td><td><b>pharaoh-v3</b><span class="why">SAVAX-WAVAX</span></td><td class="dim nowrap">Avalanche</td><td class="num">71% → <b>440%</b></td><td class="num dim">$1,110,159</td></tr><tr><td class="nowrap"><span class="flag calm">÷5.0</span></td><td>stake-dao-yield<span class="why">PYUSD-CRVUSD</span></td><td class="dim nowrap">Ethereum</td><td class="num">91% → 18%</td><td class="num dim">$14,142,127</td></tr><tr><td class="nowrap"><span class="flag l2">TVL</span></td><td>stake-dao-yield<span class="why">PYUSD-CRVUSD</span></td><td class="dim nowrap">Ethereum</td><td class="num">0.61x</td><td class="num dim">$23,146,305 → $14,142,127</td></tr></tbody></table></div><div class="note">用 <b>log-ratio</b> 判定,不是絕對百分點 —— APY 5%→10% 是翻倍(大事),200%→205% 幾乎沒變,但兩者絕對值都是 +5pp。這跟機率要用 logit 是同一個道理,只是 APY 無界所以用 log-ratio。門檻:變 1.5 倍以上且絕對變動 ≥3pp。</div><div class="section-head"><span>高獎勵池</span><span class="sub">TVL &gt; $1M</span></div><div class="tablewrap"><table style="min-width:620px"><thead><tr><th>池</th><th>鏈</th><th>總 APY</th><th>基礎</th><th>獎勵</th><th>TVL</th></tr></thead><tbody><tr class="group"><td colspan="6">重點鏈 / 協議</td></tr><tr><td><b>pharaoh-v3</b><span class="why">WAVAX-USDC</span></td><td class="dim nowrap">Avalanche</td><td class="num"><b>662%</b></td><td class="num dim">0.0%</td><td class="num">662.4%</td><td class="num dim">$1,880,318</td></tr><tr><td><b>pharaoh-v3</b><span class="why">SAVAX-WAVAX</span></td><td class="dim nowrap">Avalanche</td><td class="num"><b>440%</b></td><td class="num dim">0.0%</td><td class="num">439.7%</td><td class="num dim">$1,110,159</td></tr><tr><td><b>pharaoh-v3</b><span class="why">BTC.B-WAVAX</span></td><td class="dim nowrap">Avalanche</td><td class="num"><b>33%</b></td><td class="num dim">0.0%</td><td class="num">33.2%</td><td class="num dim">$3,400,131</td></tr><tr><td><b>pharaoh-v3</b><span class="why">WETH.E-WAVAX</span></td><td class="dim nowrap">Avalanche</td><td class="num"><b>31%</b></td><td class="num dim">0.0%</td><td class="num">31.1%</td><td class="num dim">$3,950,091</td></tr><tr class="group"><td colspan="6">其他</td></tr><tr><td>nest-cl<span class="why">WHYPE-UBTC</span></td><td class="dim nowrap">Hyperliquid L1</td><td class="num">70%</td><td class="num dim">0.0%</td><td class="num">69.9%</td><td class="num dim">$2,534,608</td></tr><tr><td>nest-cl<span class="why">WHYPE-USDC</span></td><td class="dim nowrap">Hyperliquid L1</td><td class="num">46%</td><td class="num dim">0.0%</td><td class="num">46.3%</td><td class="num dim">$5,440,502</td></tr><tr><td>stake-dao-yield<span class="why">SDPENDLE</span></td><td class="dim nowrap">Ethereum</td><td class="num">26%</td><td class="num dim">0.0%</td><td class="num">26.1%</td><td class="num dim">$2,479,090</td></tr><tr><td>morpho-blue<span class="why">KPK-WARS-YIELD</span></td><td class="dim nowrap">Ethereum</td><td class="num">23%</td><td class="num dim">0.2%</td><td class="num">22.9%</td><td class="num dim">$6,220,075</td></tr><tr><td>curve-dex<span class="why">OGN-OETH</span></td><td class="dim nowrap">Ethereum</td><td class="num">24%</td><td class="num dim">1.6%</td><td class="num">22.3%</td><td class="num dim">$1,304,067</td></tr><tr><td>stake-dao-yield<span class="why">SDCRV</span></td><td class="dim nowrap">Ethereum</td><td class="num">22%</td><td class="num dim">0.0%</td><td class="num">21.6%</td><td class="num dim">$15,216,373</td></tr><tr><td>convex-finance<span class="why">CVXCRV</span></td><td class="dim nowrap">Ethereum</td><td class="num">22%</td><td class="num dim">0.0%</td><td class="num">21.6%</td><td class="num dim">$18,657,480</td></tr><tr><td>convex-finance<span class="why">PMUSD-IREET</span></td><td class="dim nowrap">Ethereum</td><td class="num">20%</td><td class="num dim">0.1%</td><td class="num">20.1%</td><td class="num dim">$1,390,165</td></tr><tr><td>morpho-blue<span class="why">USD3L</span></td><td class="dim nowrap">Ethereum</td><td class="num">20%</td><td class="num dim">0.0%</td><td class="num">20.0%</td><td class="num dim">$5,777,619</td></tr><tr><td>usual-usd0<span class="why">USUALX</span></td><td class="dim nowrap">Ethereum</td><td class="num">30%</td><td class="num dim">11.3%</td><td class="num">18.6%</td><td class="num dim">$7,907,970</td></tr></tbody></table></div><div class="note">獎勵 APY 來自代幣排放,會隨 TVL 進來而稀釋 —— <b>不是穩定收益</b>。基礎 APY(手續費)才是結構性的。</div><div class="section-head"><span>ve(3,3) / Solidly 系</span><span class="sub">依 TVL</span></div><div class="tablewrap"><table style="min-width:480px"><thead><tr><th>ve(3,3) / Solidly 系 DEX</th><th>鏈</th><th>TVL</th><th>7d</th></tr></thead><tbody><tr><td><b><a href="https://aerodrome.finance/" target="_blank" rel="noopener">Aerodrome Slipstream</a></b></td><td class="dim nowrap">Base</td><td class="num">$47,808,492</td><td class="num"><span class="delta down">-17.0%</span></td></tr><tr><td><b><a href="https://aerodrome.finance/" target="_blank" rel="noopener">Aerodrome V1</a></b></td><td class="dim nowrap">Base</td><td class="num">$34,976,489</td><td class="num"><span class="delta down">-15.3%</span></td></tr><tr><td><b><a href="https://www.phar.gg/" target="_blank" rel="noopener">Pharaoh V3</a></b></td><td class="dim nowrap">Avalanche</td><td class="num">$23,916,214</td><td class="num"><span class="delta down">-5.1%</span></td></tr><tr><td><b><a href="https://ramses.xyz" target="_blank" rel="noopener">Ramses CL V2</a></b></td><td class="dim nowrap">Multi-Chain</td><td class="num">$6,075,121</td><td class="num"><span class="delta down">-11.0%</span></td></tr><tr><td><b><a href="https://www.phar.gg/" target="_blank" rel="noopener">Pharaoh DLMM</a></b></td><td class="dim nowrap">Avalanche</td><td class="num">$5,848,116</td><td class="num"><span class="delta up">+22.7%</span></td></tr><tr><td><b><a href="https://www.phar.gg/" target="_blank" rel="noopener">Pharaoh CL</a></b></td><td class="dim nowrap">Avalanche</td><td class="num">$3,775,646</td><td class="num"><span class="delta down">-2.0%</span></td></tr><tr><td><b><a href="https://velodrome.finance/" target="_blank" rel="noopener">Velodrome V3</a></b></td><td class="dim nowrap">Multi-Chain</td><td class="num">$3,408,150</td><td class="num"><span class="delta down">-18.6%</span></td></tr><tr><td><b><a href="https://velodrome.finance/" target="_blank" rel="noopener">Velodrome V2</a></b></td><td class="dim nowrap">Multi-Chain</td><td class="num">$2,723,192</td><td class="num"><span class="delta down">-17.3%</span></td></tr><tr><td><b><a href="https://www.shadow.so" target="_blank" rel="noopener">Shadow Exchange CLMM</a></b></td><td class="dim nowrap">Sonic</td><td class="num">$1,205,443</td><td class="num"><span class="delta down">-5.9%</span></td></tr><tr><td><b><a href="https://www.thena.fi" target="_blank" rel="noopener">THENA INTEGRAL</a></b></td><td class="dim nowrap">Binance</td><td class="num">$1,178,289</td><td class="num"><span class="delta down">-26.1%</span></td></tr><tr><td><b><a href="https://blackhole.xyz/" target="_blank" rel="noopener">Blackhole CLMM</a></b></td><td class="dim nowrap">Avalanche</td><td class="num">$1,160,705</td><td class="num"><span class="delta down">-17.1%</span></td></tr><tr><td><b><a href="https://www.shadow.so/" target="_blank" rel="noopener">Shadow Exchange Legacy</a></b></td><td class="dim nowrap">Sonic</td><td class="num">$919,237</td><td class="num"><span class="delta down">-4.9%</span></td></tr><tr><td><b><a href="https://thena.fi/" target="_blank" rel="noopener">THENA V1</a></b></td><td class="dim nowrap">Multi-Chain</td><td class="num">$867,646</td><td class="num"><span class="delta down">-14.5%</span></td></tr><tr><td><b><a href="https://blackhole.xyz/" target="_blank" rel="noopener">Blackhole AMM</a></b></td><td class="dim nowrap">Avalanche</td><td class="num">$847,311</td><td class="num"><span class="delta down">-13.1%</span></td></tr><tr><td><b><a href="https://www.phar.gg/" target="_blank" rel="noopener">Pharaoh V3 Legacy</a></b></td><td class="dim nowrap">Avalanche</td><td class="num">$809,197</td><td class="num"><span class="delta down">-17.6%</span></td></tr><tr><td><b><a href="https://ramses.xyz" target="_blank" rel="noopener">Ramses Legacy V2</a></b></td><td class="dim nowrap">Multi-Chain</td><td class="num">$491,039</td><td class="num"><span class="delta up">+1.3%</span></td></tr><tr><td><b><a href="https://www.thena.fi" target="_blank" rel="noopener">THENA FUSION</a></b></td><td class="dim nowrap">Binance</td><td class="num">$378,384</td><td class="num"><span class="delta down">-22.6%</span></td></tr><tr><td><b><a href="https://swapx.fi/" target="_blank" rel="noopener">SwapX Algebra</a></b></td><td class="dim nowrap">Sonic</td><td class="num">$229,217</td><td class="num"><span class="delta down">-10.4%</span></td></tr><tr><td><b><a href="https://velodrome.finance/" target="_blank" rel="noopener">Velodrome V1</a></b></td><td class="dim nowrap">Optimism</td><td class="num">$223,267</td><td class="num"><span class="delta down">-7.3%</span></td></tr><tr><td><b><a href="https://ramses.xyz" target="_blank" rel="noopener">Ramses DLMM</a></b></td><td class="dim nowrap">Multi-Chain</td><td class="num">$220,209</td><td class="num"><span class="delta up">+12.0%</span></td></tr></tbody></table></div><div class="section-head"><span>安全事件</span><span class="sub">近 14 天</span></div><div class="tablewrap"><table style="min-width:520px"><thead><tr><th>日期</th><th>目標</th><th>損失</th><th>手法</th></tr></thead><tbody><tr><td class="dim nowrap">12-04</td><td><b>PEAKDEFI</b></td><td class="num">$33,820</td><td>Reward Logic Flaw</td></tr><tr><td class="dim nowrap">12-03</td><td><b>Hydration Lending</b></td><td class="num">$2,230,000</td><td>Caller Impersonation</td></tr><tr><td class="dim nowrap">12-02</td><td><b>ApeChain Bridge</b></td><td class="num">$9,870,000</td><td>Unbacked Mint</td></tr><tr><td class="dim nowrap">12-02</td><td><b>ICPSwap</b></td><td class="num">$11,700</td><td>Swap Logic Flaw</td></tr><tr><td class="dim nowrap">12-01</td><td><b>Unlock Protocol</b></td><td class="num">$19,196</td><td>Malicious Proposal</td></tr><tr><td class="dim nowrap">12-01</td><td><b>Electrum-LTC</b></td><td class="num">$0</td><td>Signature Verification Flaw</td></tr><tr><td class="dim nowrap">11-30</td><td><b>Permapod</b></td><td class="num">$0</td><td>Unknown</td></tr><tr><td class="dim nowrap">11-29</td><td><b>POTS Money</b></td><td class="num">$5,724,519</td><td>Private Key Compromised</td></tr><tr><td class="dim nowrap">11-29</td><td><b>EYEONTHESKY (EOS)</b></td><td class="num">$68,700</td><td>Arithmetic Error</td></tr><tr><td class="dim nowrap">11-27</td><td><b>DiversiFi</b></td><td class="num">$353,000</td><td>Supply Chain Attack</td></tr><tr><td class="dim nowrap">11-27</td><td><b>Atoshi Bridge</b></td><td class="num">$60,300</td><td>Deployer Key Compromised</td></tr><tr><td class="dim nowrap">11-26</td><td><b>SVT</b></td><td class="num">$56,800</td><td>Swap Logic Flaw</td></tr><tr><td class="dim nowrap">11-24</td><td><b>Bullpen</b></td><td class="num">$2,570,000</td><td>Unknown</td></tr><tr><td class="dim nowrap">11-24</td><td><b>Biswap V3</b></td><td class="num">$51,000</td><td>Incorrect Share Accounting</td></tr><tr><td class="dim nowrap">11-22</td><td><b>Endurance Bridge</b></td><td class="num">$1,040,000</td><td>Unbacked Cross-Chain Mint</td></tr></tbody></table></div><div class="note">看手法不要只看金額 —— 同一個手法能不能用在你跑的協議上,那才是該問的問題。</div><div class="section-head"><span>新上架協議</span></div><div class="tablewrap"><table style="min-width:520px"><thead><tr><th>上架</th><th>協議</th><th>類型</th><th>鏈</th><th>TVL</th></tr></thead><tbody><tr><td class="dim nowrap">12-05</td><td><a href="https://www.polyfollow.com" target="_blank" rel="noopener">Polyfollow</a> </td><td class="dim nowrap">Interface</td><td class="dim nowrap">?</td><td class="num">$0</td></tr><tr><td class="dim nowrap">12-05</td><td><a href="https://hay.app/" target="_blank" rel="noopener">Haystack Router</a> </td><td class="dim nowrap">DEX Aggregator</td><td class="dim nowrap">?</td><td class="num">$0</td></tr><tr><td class="dim nowrap">12-05</td><td>Yosuku </td><td class="dim nowrap">Interface</td><td class="dim nowrap">?</td><td class="num">$0</td></tr><tr><td class="dim nowrap">12-05</td><td>Lean AMM </td><td class="dim nowrap">Dexs</td><td class="dim nowrap">Solana</td><td class="num">$15,849</td></tr><tr><td class="dim nowrap">12-05</td><td>Opportunity </td><td class="dim nowrap">Yield</td><td class="dim nowrap">Arbitrum</td><td class="num">$3,342</td></tr><tr><td class="dim nowrap">12-05</td><td>Ordenfi </td><td class="dim nowrap">AI Agents</td><td class="dim nowrap">Arc</td><td class="num">$1</td></tr><tr><td class="dim nowrap">12-05</td><td><a href="https://raydium.io" target="_blank" rel="noopener">Raydium Pool Creation</a> </td><td class="dim nowrap">Dexs</td><td class="dim nowrap">?</td><td class="num">$0</td></tr><tr><td class="dim nowrap">12-05</td><td><a href="https://atlas.layerzero.network/" target="_blank" rel="noopener">LayerZero ATLAS</a> </td><td class="dim nowrap">Derivatives</td><td class="dim nowrap">?</td><td class="num">$0</td></tr><tr><td class="dim nowrap">12-05</td><td><a href="https://lend.lido.fi/" target="_blank" rel="noopener">Lido Lend</a> </td><td class="dim nowrap">Lending</td><td class="dim nowrap">Ethereum</td><td class="num">$1,718,468</td></tr><tr><td class="dim nowrap">12-04</td><td><a href="https://app.sky.money/" target="_blank" rel="noopener">SkyLink</a> </td><td class="dim nowrap">Cross Chain Bridge</td><td class="dim nowrap">?</td><td class="num">$0</td></tr><tr><td class="dim nowrap">12-04</td><td>Regents Autolaunch </td><td class="dim nowrap">Launchpad</td><td class="dim nowrap">Multi-Chain</td><td class="num">$22,735</td></tr><tr><td class="dim nowrap">12-04</td><td>Glowing Futures Inc </td><td class="dim nowrap">Onchain Capital Allocator</td><td class="dim nowrap">?</td><td class="num">$0</td></tr><tr><td class="dim nowrap">12-04</td><td>Perma </td><td class="dim nowrap">Options</td><td class="dim nowrap">Hyperliquid L1</td><td class="num">$125</td></tr><tr><td class="dim nowrap">12-04</td><td>Kinlend </td><td class="dim nowrap">Lending</td><td class="dim nowrap">Elysium Kinetiq</td><td class="num">$0</td></tr><tr><td class="dim nowrap">12-04</td><td>Comfy DEX </td><td class="dim nowrap">Dexs</td><td class="dim nowrap">0G</td><td class="num">$327,092</td></tr></tbody></table></div><footer>由 crypto-bot 自動產生 · DefiLlama(協議 / 收益 / 駭客)· Grok(Venice API,含 X 搜尋)<br><b>不構成投資建議。</b>套利機會多半在被公開時就已收斂,高 APY 多半來自排放而非手續費。下手前自己再算一次。</footer></body></html>
